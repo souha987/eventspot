@@ -1,5 +1,7 @@
 # ⚡ EventSpot — Plateforme de Gestion d'Événements & API REST
 
+[![Symfony CI](https://github.com/souha987/eventspot/actions/workflows/ci.yml/badge.svg)](https://github.com/souha987/eventspot/actions/workflows/ci.yml)
+
 **EventSpot** est une application web moderne développée avec **Symfony 7.4** et **API Platform 4.3** permettant de découvrir, filtrer, créer et gérer des événements, lieux, tags et inscriptions avec une gestion complète des rôles (`ROLE_USER`, `ROLE_ORGANISATEUR`, `ROLE_ADMIN`).
 
 ---
