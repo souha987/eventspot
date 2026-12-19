@@ -14,7 +14,7 @@ class EvenementControllerTest extends WebTestCase
         $client->request('GET', '/evenements');
 
         $this->assertResponseIsSuccessful();
-        $this->assertSelectorExists('table');
+        $this->assertSelectorTextContains('h1', 'Événements');
     }
 
     public function testShowPageLoads(): void
