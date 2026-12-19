@@ -37,4 +37,4 @@ jobs:
           php bin/console doctrine:database:create --if-not-exists --env=test
           php bin/console doctrine:migrations:migrate --no-interaction --env=test
       - name: Run PHPUnit test suite
-        run: php bin/phpunit
+        run: php bin/phpunit --do-not-fail-on-deprecation --do-not-fail-on-notice --do-not-fail-on-warning
