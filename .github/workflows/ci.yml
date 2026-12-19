@@ -31,7 +31,7 @@ jobs:
           extensions: pdo_mysql, intl, ctype, iconv
           tools: composer:v2
       - name: Install Composer dependencies
-        run: composer install --no-interaction --prefer-dist --no-progress
+        run: composer install --no-interaction --prefer-dist --no-progress --ignore-platform-req=php
       - name: Run Doctrine migrations (test)
         run: php bin/console doctrine:migrations:migrate --no-interaction --env=test
       - name: Run PHPUnit test suite
